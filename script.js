@@ -10,22 +10,16 @@ $(() => {
   // });
 
   // 1. Target elements: ID, class, HTML tag
-  // console.log($("#main-title"));
-  // console.log($(".card"));
-  // console.log($("h2"));
+ 
 
   // 2. Explore the jQuery object
-  // console.log(typeof $("#main-title"));
-  // console.log($(".card").length);
-  // console.log($(".card")[0]);
-  // console.log(Array.isArray($(".card")));
+  
 
   // 3. Read and inject text
-  // console.log($("#main-title").text());
-  // $("#main-title").text("WE LOVE JQUERY");
+  
 
   // 4. Inject HTML (trusted content only)
-  // $("#description").html("Today we learn <strong>jQuery!</strong>");
+  
 
   // 5. Create an element
   // const newCard = $("<div>");
@@ -35,8 +29,7 @@ $(() => {
   // 6. Append the new element (enable step 5 first)
   // $("#container").append(newCard);
 
-  // 7. Prepend an element
-  // $("#container").prepend($("<p>").text("First element"));
+
 
   // 8. Change styling
   // $(".card").css("background-color", "pink");
@@ -51,10 +44,24 @@ $(() => {
   // 10. Remove an element
   // $("#description").remove();
 
-  // 11. Empty a container
-  // $("#container").empty();
+  
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
   // ==========================================
   // DAY 2 - METHODS AND INTERACTIVITY
   // ==========================================
