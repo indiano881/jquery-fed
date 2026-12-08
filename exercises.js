@@ -43,15 +43,24 @@ $(() => {
   const pokemons = [
     "Pikachu",
     "Charmander",
-    "Bulbasaur",
-    "Squirtle",
-    "Eevee"
+    "Bulbasaur"
   ];
 
+
+  //SKIP FOREACH USE .EQ and just 3 pokemons
   // Loop through the array.
+  const pikachuDiv= $("<div>")
+  pikachuDiv.text(pokemons[0])
+  $("#container").append(pikachuDiv)
+    const charmDiv= $("<div>")
+  charmDiv.text(pokemons[1])
+  $("#container").append(charmDiv)
+    const bulbasaurDiv= $("<div>")
+  bulbasaurDiv.text(pokemons[2])
+  $("#container").append(bulbasaurDiv)
   // Create a div for each Pokemon.
   // Add the Pokemon name as text.
-  // Add the class "card".
+  // Add the class "card". .addClass("clasnname")
   // Append each card to #container.
   // BONUS: Try to use method chaining.
 

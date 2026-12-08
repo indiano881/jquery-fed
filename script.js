@@ -1,4 +1,118 @@
-$(() => {
+
+
+
+
+
+$(document).ready(function(){
+
+const divsWithCardClass= $(".card")
+
+
+//we wont to target single elemts
+
+
+
+
+console.log(divsWithCardClass[0])//targeting native, you cannot continue using jquery you need vanilla js
+//divsWithCardClass[0].text("ERRROR????")
+
+//TLDR IN JQUERY DONT USE [] USE .eq()
+
+divsWithCardClass.eq(0).text("NO ERROR")
+divsWithCardClass[1].textContent= "WORKING???" 
+
+$("#description").remove()
+
+
+const navbar= $("<nav>")
+
+$("#main-title").append(navbar)
+
+navbar.text("HI AM A NAVBAR")
+
+
+
+/// in jquery addEvent listenr is the .on(inside is same logic)
+
+//1creating a button
+//2.append button in html
+//3.add a text
+//4add and .on() aka add event listenr
+
+
+const newButton= $("<button>")
+$("#container").append(newButton)
+newButton.text("CLICK ME")
+/* newButton.on("mouseenter", ()=> {
+  console.log("mouse has entered the button")
+}) */
+
+newButton.click(()=>console.log("click"))
+newButton.mouseenter(()=>console.log("mouseenter"))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*   console.log("DOM")
+
+
+   // 1. Target elements: ID, class, HTML tag
+  $("#container").text("Hello")
+  //$ mean query selector+ query slectorall 
+  console.log($("#container"))
+  console.log($(".card"))
+  console.log($("div"))
+
+  // 3. Read and inject text
+  //text as textContet and html insertHTML js
+  $("#main-title").text("<p><h6>I am a baby footer</h6></p>")
+
+  $("#container").html("<p><h6>I am a baby footer</h6></p>")
+
+
+
+
+  ///dollar sign also to creat a new html tag
+
+  const newCard= $("div:last");
+  newCard.text("HI I MA NEW BORN DIV")
+  $("#container").append(newCard)
+  newCard.addClass("card2")
+
+
+  $(".card:even").css({background_color : "red", padding: "40px"}) */
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   // ==========================================
   // DAY 1 - JQUERY FUNDAMENTALS
@@ -9,13 +123,13 @@ $(() => {
   //   console.log(data);
   // });
 
-  // 1. Target elements: ID, class, HTML tag
+ 
  
 
   // 2. Explore the jQuery object
   
 
-  // 3. Read and inject text
+  
   
 
   // 4. Inject HTML (trusted content only)
@@ -171,4 +285,3 @@ $(() => {
   //   .done(data => console.log(data))
   //   .fail(() => console.log("Something went wrong!"));
 
-});
