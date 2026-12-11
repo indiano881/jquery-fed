@@ -1,9 +1,128 @@
 
 
+$(()=> {
+
+
+  console.log($("#main-title").length)
+
+  console.log($(".card").length)
+
+
+  const targetTitle= $("#main-title")
+
+  targetTitle.html("<h6>CHANGING tetxt </h6>") //not safe especially if you put and input file din this way
+
+  //goal now is to create a new butto
+  //inject text
+  //append into id conainer
+
+  const newButton= $("<button>") 
+  
+  newButton.text("Hi i am a new born button, click me please")
+  console.log(newButton)
+  $("#container").append(newButton)
 
 
 
-$(document).ready(function(){
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  //is targeting the new button-done
+  //attache a click event
+  //when we click some styling is either add or removed
+
+  //const newButton= $("<button>") 
+
+newButton.on("mouseenter", ()=> {
+  //target di .card
+  //add either slying .css or add a new class . addClass method
+
+  $(".card").css("background-color" , "red")
+})
+
+//new task target frist button
+//add .on
+//when click we add class
+
+//$("#test-button").on("click", ()=> $(".card").toggleClass("highlight"))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const pokemonArray= ["charmender", "charmeleon", "charizard", "pikachu", "chuwbecca"];
+
+$(".card").each((index, element)=> {
+  $(element).text(pokemonArray[index])//text ijection
+} ) 
+
+const filteredJqueryObject= $(".card").filter((index, element)=> $(element).text().toLowerCase().includes("cha"))
+
+console.log(filteredJqueryObject)
+
+console.log(Array.isArray(filteredJqueryObject))
+
+
+//img
+//input field 
+//default jquery anumation - not necessary but cool. to show
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+
 
 const divsWithCardClass= $(".card")
 
@@ -47,8 +166,8 @@ newButton.text("CLICK ME")
   console.log("mouse has entered the button")
 }) */
 
-newButton.click(()=>console.log("click"))
-newButton.mouseenter(()=>console.log("mouseenter"))
+/* newButton.click(()=>console.log("click"))
+newButton.mouseenter(()=>console.log("mouseenter")) */
 
 
 
@@ -98,7 +217,7 @@ newButton.mouseenter(()=>console.log("mouseenter"))
   newCard.addClass("card2")
 
 
-  $(".card:even").css({background_color : "red", padding: "40px"}) */
+  $(".card:even").css({background_color : "red", padding: "40px"}) */ 
 });
 
 
